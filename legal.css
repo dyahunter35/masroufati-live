@@ -1,28 +1,104 @@
 :root {
   color-scheme: light;
-  font-family: system-ui, sans-serif;
-  color: #172438;
-  background: #edf4f9;
+  --ink: #0a2740;
+  --navy: #082237;
+  --teal: #13d1c3;
+  --mint: #e0fbf3;
+  --canvas: #f0f4f7;
+  --muted: #475569;
+  --line: #cbd5e1;
+  font-family: system-ui, "Segoe UI", Tahoma, sans-serif;
+  color: var(--ink);
+  background: var(--canvas);
 }
 
-body { margin: 0; line-height: 1.85; }
-
-main {
-  max-width: 44rem;
-  margin: clamp(1rem, 5vw, 4rem) auto;
-  padding: clamp(1rem, 5vw, 2.75rem);
-  border: 1px solid #d6e2eb;
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; line-height: 1.75; }
+a { color: #086270; text-underline-offset: .2em; overflow-wrap: anywhere; }
+button { font: inherit; }
+:focus-visible { outline: 3px solid #4c87dd; outline-offset: 4px; }
+.site-width { width: min(calc(100% - 2rem), 70rem); margin-inline: auto; }
+.site-header { background: white; border-bottom: 1px solid var(--line); }
+.header-inner, .site-nav, .brand, .actions, .site-footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .65rem 1rem;
+}
+.header-inner { justify-content: space-between; padding-block: .8rem; }
+.brand { gap: .65rem; color: var(--ink); font-weight: 800; text-decoration: none; }
+.brand img { display: block; border-radius: .7rem; }
+.site-nav { gap: .25rem .8rem; }
+.site-nav a { display: inline-block; padding: .45rem .35rem; color: var(--muted); text-decoration: none; }
+.site-nav a:hover, .site-nav a[aria-current] { color: #086270; text-decoration: underline; }
+.language {
+  padding: .35rem .8rem;
+  color: var(--ink);
+  background: var(--mint);
+  border: 1px solid #a6ddcf;
+  border-radius: .65rem;
+  cursor: pointer;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 1rem;
+  margin-block: clamp(1.25rem, 4vw, 3rem) 1.25rem;
+  padding: clamp(1.4rem, 5vw, 3.75rem);
+  border-radius: 1.75rem;
+  color: white;
+  background: linear-gradient(140deg, #082237 20%, #0b415d 72%, #086270);
+}
+.hero h1 { max-width: 13ch; font-size: clamp(2.15rem, 5.9vw, 4rem); line-height: 1.18; }
+.hero p { max-width: 48ch; color: #deebf4; }
+.hero img { display: block; width: min(100%, 24rem); height: auto; margin-inline: auto; }
+.actions { gap: .7rem; margin-top: 1.5rem; }
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: .55rem 1rem;
+  border: 1px solid transparent;
+  border-radius: .8rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+.button.primary { color: var(--navy); background: var(--teal); }
+.button.primary:hover { background: #7be5d9; }
+.button.secondary { color: white; border-color: #8cb6c6; }
+.button.secondary:hover { background: #ffffff17; }
+.hero .alternate-download { margin: .75rem 0 0; }
+.alternate-download a { color: inherit; }
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  padding: 1.5rem clamp(1.25rem, 4vw, 2.5rem);
+  background: white;
+  border: 1px solid var(--line);
   border-radius: 1.25rem;
-  background: #fff;
 }
+.features section { border-inline-start: 3px solid var(--teal); padding-inline-start: .9rem; }
+.features h2 { margin: 0 0 .25rem; font-size: 1.1rem; }
+.features p { margin: 0; color: var(--muted); }
+.document {
+  max-width: 52rem;
+  margin-block: clamp(1.25rem, 4vw, 3rem);
+  padding: clamp(1.15rem, 5vw, 3.2rem);
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 1.4rem;
+}
+.document h1 { font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.2; }
+.document h2 { margin: 1.5em 0 .35em; font-size: 1.2rem; }
+h1 { margin: 0 0 .45em; }
+p { margin: 0 0 1em; }
+small { color: var(--muted); }
+.site-footer { justify-content: space-between; padding-block: 1.35rem 2rem; color: var(--muted); }
 
-nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
-h1 { margin-bottom: .2em; font-size: clamp(1.8rem, 5vw, 2.6rem); }
-h2 { margin-block: 1.6em .4em; font-size: 1.25rem; }
-p { margin-block: 0 1em; }
-a { color: #075788; text-underline-offset: .18em; overflow-wrap: anywhere; }
-small { color: #495b6e; }
-
-@media (max-width: 50rem) {
-  main { margin-inline: 1rem; }
+@media (max-width: 45rem) {
+  .hero, .features { grid-template-columns: 1fr; }
+  .hero img { width: min(70%, 16rem); }
 }

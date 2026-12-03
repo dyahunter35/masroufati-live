@@ -1,23 +1,62 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-english-title="Masroufati | Expense and Budget Tracker">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="مصروفاتي تطبيق لمتابعة المصاريف والميزانيات، وإدارة المحافظ الشخصية والمشتركة.">
-  <title>عن مصروفاتي | About Masroufati</title>
+  <meta name="theme-color" content="#082237">
+  <meta name="description" content="مصروفاتي تطبيق لمتابعة المصاريف والميزانيات وإدارة المحافظ الشخصية والمشتركة.">
+  <title>مصروفاتي | إدارة المصاريف والميزانيات</title>
   <link rel="icon" href="favicon.png">
   <link rel="stylesheet" href="legal.css">
+  <script src="site-language.js" defer></script>
 </head>
 <body>
-  <main>
-    <h1>مصروفاتي</h1>
-    <p>مصروفاتي تطبيق لتسجيل المصاريف والإيرادات ومتابعة الميزانيات. يمكنك إنشاء محافظ شخصية أو مشتركة، وتصنيف المعاملات ومراجعة ملخصات الإنفاق.</p>
-    <p>يمكنك دعوة أفراد العائلة أو أعضاء المجموعة إلى محفظة مشتركة، والاطلاع على السجلات بحسب صلاحيات كل عضو. سجّل الدخول بالبريد الإلكتروني أو بحساب Google.</p>
-    <p><a href="./">افتح مصروفاتي</a></p>
-    <nav aria-label="معلومات الخدمة">
-      <a href="privacy.html">سياسة الخصوصية</a>
-      <a href="terms.html">شروط الخدمة</a>
-    </nav>
+  <header class="site-header">
+    <div class="site-width header-inner">
+      <a class="brand" href="about.html">
+        <img src="icons/Icon-192.png" alt="" width="36" height="36">
+        <span data-locale="ar">مصروفاتي</span><span data-locale="en" hidden>Masroufati</span>
+      </a>
+      <nav class="site-nav">
+        <a href="about.html" aria-current="page"><span data-locale="ar">الرئيسية</span><span data-locale="en" hidden>Home</span></a>
+        <a href="terms.html"><span data-locale="ar">شروط الخدمة</span><span data-locale="en" hidden>Terms</span></a>
+        <a href="privacy.html"><span data-locale="ar">الخصوصية</span><span data-locale="en" hidden>Privacy</span></a>
+        <a href="https://github.com/dyahunter35/masroufati-live/releases/download/latest/masroufati-arm64-release.apk"><span data-locale="ar">تنزيل Android</span><span data-locale="en" hidden>Download for Android</span></a>
+        <button class="language" type="button" data-language-toggle hidden></button>
+      </nav>
+    </div>
+  </header>
+  <main class="site-width">
+    <section class="hero">
+      <div>
+        <h1><span data-locale="ar">تابع مصروفاتك في مكان واحد</span><span data-locale="en" hidden>Keep track of your spending</span></h1>
+        <p><span data-locale="ar">سجّل مصاريفك وإيراداتك، وتابع ميزانيتك. أنشئ محفظة شخصية أو شارك محفظة مع عائلتك أو مجموعتك.</span><span data-locale="en" hidden>Record expenses and income, stay on top of your budget, and manage a personal wallet or share one with family and friends.</span></p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/dyahunter35/masroufati-live/releases/download/latest/masroufati-arm64-release.apk"><span data-locale="ar">تنزيل تطبيق Android</span><span data-locale="en" hidden>Download Android app</span></a>
+          <a class="button secondary" href="./"><span data-locale="ar">افتح تطبيق الويب</span><span data-locale="en" hidden>Open web app</span></a>
+        </div>
+        <p class="alternate-download"><a href="https://github.com/dyahunter35/masroufati-live/releases/download/latest/masroufati-universal-release.apk"><span data-locale="ar">تنزيل النسخة الشاملة</span><span data-locale="en" hidden>Download universal APK</span></a></p>
+      </div>
+      <img src="assets/assets/images/onboarding_finance.png" alt="" width="850" height="850" fetchpriority="high">
+    </section>
+    <div class="features">
+      <section>
+        <h2><span data-locale="ar">المصاريف والإيرادات</span><span data-locale="en" hidden>Expenses and income</span></h2>
+        <p><span data-locale="ar">سجّل معاملاتك وصنّفها وراجع حركة أموالك.</span><span data-locale="en" hidden>Record and categorize transactions to see where your money goes.</span></p>
+      </section>
+      <section>
+        <h2><span data-locale="ar">الميزانية</span><span data-locale="en" hidden>Budgeting</span></h2>
+        <p><span data-locale="ar">حدّد ميزانيتك الشهرية وتابع المبلغ المتبقي.</span><span data-locale="en" hidden>Set a monthly budget and see how much you have left.</span></p>
+      </section>
+      <section>
+        <h2><span data-locale="ar">المحافظ المشتركة</span><span data-locale="en" hidden>Shared wallets</span></h2>
+        <p><span data-locale="ar">ادعُ أعضاء المجموعة وحدّد صلاحياتهم.</span><span data-locale="en" hidden>Invite others to a wallet and manage what each member can access.</span></p>
+      </section>
+    </div>
   </main>
+  <footer class="site-width site-footer">
+    <small><span data-locale="ar">مصروفاتي</span><span data-locale="en" hidden>Masroufati</span></small>
+    <a href="mailto:dyahunter35@gmail.com"><span data-locale="ar">تواصل معنا</span><span data-locale="en" hidden>Contact support</span></a>
+  </footer>
 </body>
 </html>
