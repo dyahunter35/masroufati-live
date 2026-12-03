@@ -1,0 +1,35 @@
+{
+    "name": "مصروفاتي - إدارة المصاريف المالية",
+    "short_name": "مصروفاتي",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#1E5F8A",
+    "theme_color": "#1E5F8A",
+    "description": "تطبيق ذكي لإدارة المحافظ والمصاريف الشخصية والمشتركة في الوقت الفعلي",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
