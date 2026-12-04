@@ -7,63 +7,110 @@
   <meta name="description" content="كيف يجمع مصروفاتي البيانات ويستخدمها ويشاركها، وكيف تطلب حذفها.">
   <title>سياسة الخصوصية | مصروفاتي</title>
   <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="about.css">
   <link rel="stylesheet" href="legal.css">
   <script src="site-language.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="site-width header-inner">
-      <a class="brand" href="about.html">
-        <img src="icons/Icon-192.png" alt="" width="36" height="36">
-        <span data-locale="ar">مصروفاتي</span><span data-locale="en" hidden>Masroufati</span>
-      </a>
-      <nav class="site-nav">
-        <a href="about.html"><span data-locale="ar">الرئيسية</span><span data-locale="en" hidden>Home</span></a>
-        <a href="terms.html"><span data-locale="ar">شروط الخدمة</span><span data-locale="en" hidden>Terms</span></a>
-        <a href="privacy.html" aria-current="page"><span data-locale="ar">الخصوصية</span><span data-locale="en" hidden>Privacy</span></a>
-        <a href="https://github.com/dyahunter35/masroufati-live/releases/download/latest/masroufati-arm64-release.apk"><span data-locale="ar">تنزيل Android</span><span data-locale="en" hidden>Download for Android</span></a>
-        <button class="language" type="button" data-language-toggle hidden></button>
-      </nav>
-    </div>
+  <a class="skip-link" href="#main"><span data-locale="ar">انتقل إلى المحتوى</span><span data-locale="en" hidden>Skip to content</span></a>
+  <header class="wrap top">
+    <a class="brand" href="about.html">
+      <img src="icons/Icon-192.png" alt="" width="44" height="44">
+      <span data-locale="ar">مصروفاتي</span><span data-locale="en" hidden>Masroufati</span>
+    </a>
+    <nav class="nav">
+      <a href="about.html"><span data-locale="ar">الرئيسية</span><span data-locale="en" hidden>Home</span></a>
+      <a href="terms.html"><span data-locale="ar">شروط الخدمة</span><span data-locale="en" hidden>Terms</span></a>
+      <a href="privacy.html" aria-current="page"><span data-locale="ar">الخصوصية</span><span data-locale="en" hidden>Privacy</span></a>
+      <a href="https://github.com/dyahunter35/masroufati-live/releases/download/latest/masroufati-arm64-release.apk"><span data-locale="ar">تنزيل Android</span><span data-locale="en" hidden>Download for Android</span></a>
+    </nav>
+    <button class="language" type="button" data-language-toggle hidden></button>
   </header>
-  <main class="site-width document">
+  <main class="wrap" id="main" tabindex="-1">
     <article data-locale="ar">
-      <h1>سياسة الخصوصية</h1>
-      <p><small>آخر تحديث <time datetime="2026-12-03">3 ديسمبر 2026</time></small></p>
-      <p>توضح هذه السياسة كيف يتعامل مصروفاتي مع بياناتك عند استخدام الموقع أو التطبيق لتسجيل مصاريفك وإدارة ميزانياتك ومحافظك.</p>
-
-      <h2>الحساب وتسجيل الدخول باستخدام Google</h2>
-      <p>نستخدم اسمك وبريدك الإلكتروني لإنشاء ملفك والتعرّف على حسابك. إذا اخترت تسجيل الدخول باستخدام Google، يشارك Google معنا بيانات الهوية الأساسية مثل بريدك الإلكتروني ومعرّف حسابك والاسم وصورة الملف الشخصي إذا أتاحها. تتحقق خدمة Supabase Auth من هويتك وتربطها بحساب مصروفاتي، وقد تخزّن بيانات الملف الشخصي مع الحساب. نستخدم بيانات Google للمصادقة وإدارة الحساب وعرض هوية صاحب الحساب داخل الخدمة. لا نطلب الوصول إلى رسائل Gmail أو ملفات Google Drive، ولا نبيع بيانات Google أو نستخدمها للإعلانات.</p>
-
-      <h2>بيانات المصاريف والتخزين المحلي</h2>
-      <p>يعالج مصروفاتي البيانات التي تدخلها، مثل أسماء المحافظ والمعاملات ومبالغها وتصنيفاتها وملاحظاتها والميزانيات والأهداف المالية، لعرض السجلات والملخصات ومزامنة البيانات التي تدعمها الخدمة. يحتفظ التطبيق أيضًا ببعض الإعدادات والبيانات على جهازك أو في متصفحك لدعم الاستخدام دون اتصال. عند استخدام أدوات اختيار صور الإيصالات أو الإدخال الصوتي، يطلب التطبيق أذونات الجهاز اللازمة للميزة، وقد تُعالج خدمة التعرف على الكلام في جهازك أو متصفحك الإدخال الصوتي.</p>
-
-      <h2>المشاركة ومقدمو الخدمة</h2>
-      <p>تظهر سجلات المحفظة المشتركة والمعلومات المتعلقة بنشاط أعضائها للمشاركين فيها بحسب صلاحياتهم. عند تصدير تقرير أو نسخة احتياطية ومشاركتها، يستلم الملف من تختاره أنت. نستخدم Supabase للمصادقة وتخزين البيانات ومزامنتها، وGoogle عند اختيار تسجيل الدخول به، وGitHub Pages لاستضافة موقع الويب. قد تعالج خدمات الاستضافة معلومات الاتصال اللازمة لتقديم الخدمة وتشغيلها.</p>
-
-      <h2>الاحتفاظ بالبيانات وطلبات الحذف</h2>
-      <p>نحتفظ ببيانات الحساب والسجلات ما دامت مطلوبة لتشغيل حسابك وتقديم الخدمة. لطلب الوصول إلى بياناتك أو تصحيحها أو حذف حسابك والبيانات المرتبطة به، راسلنا من بريد حسابك. قد تستلزم معالجة الطلب التحقق من هويتك ومراجعة السجلات المشتركة أو البيانات التي يلزم الاحتفاظ بها بموجب القانون. يمكنك إدارة وصول مصروفاتي من إعدادات حساب Google، ومسح البيانات المحلية من إعدادات التطبيق أو المتصفح.</p>
-
-      <h2>التواصل</h2>
-      <p>لأي سؤال أو طلب يتعلق ببياناتك، راسلنا على <a href="mailto:dyahunter35@gmail.com" dir="ltr">dyahunter35@gmail.com</a>.</p>
+      <header class="legal-title">
+        <h1>سياسة الخصوصية</h1>
+        <p><small>آخر تحديث <time datetime="2026-12-03">3 ديسمبر 2026</time></small></p>
+      </header>
+      <div class="legal-layout">
+        <nav class="legal-index" aria-labelledby="contents-ar">
+          <h2 id="contents-ar">في هذه الصفحة</h2>
+          <ul>
+            <li><a href="#ar-accounts">الحساب وتسجيل الدخول باستخدام Google</a></li>
+            <li><a href="#ar-local-storage">بيانات المصاريف والتخزين المحلي</a></li>
+            <li><a href="#ar-sharing">المشاركة ومقدمو الخدمة</a></li>
+            <li><a href="#ar-retention">الاحتفاظ بالبيانات وطلبات الحذف</a></li>
+            <li><a href="#ar-contact">التواصل</a></li>
+          </ul>
+        </nav>
+        <div class="legal-copy">
+          <p>توضح هذه السياسة كيف يتعامل مصروفاتي مع بياناتك عند استخدام الموقع أو التطبيق لتسجيل مصاريفك وإدارة ميزانياتك ومحافظك.</p>
+          <section>
+            <h2 id="ar-accounts" tabindex="-1">الحساب وتسجيل الدخول باستخدام Google</h2>
+            <p>نستخدم اسمك وبريدك الإلكتروني لإنشاء ملفك والتعرّف على حسابك. إذا اخترت تسجيل الدخول باستخدام Google، يشارك Google معنا بيانات الهوية الأساسية مثل بريدك الإلكتروني ومعرّف حسابك والاسم وصورة الملف الشخصي إذا أتاحها. تتحقق خدمة Supabase Auth من هويتك وتربطها بحساب مصروفاتي، وقد تخزّن بيانات الملف الشخصي مع الحساب. نستخدم بيانات Google للمصادقة وإدارة الحساب وعرض هوية صاحب الحساب داخل الخدمة. لا نطلب الوصول إلى رسائل Gmail أو ملفات Google Drive، ولا نبيع بيانات Google أو نستخدمها للإعلانات.</p>
+          </section>
+          <section>
+            <h2 id="ar-local-storage" tabindex="-1">بيانات المصاريف والتخزين المحلي</h2>
+            <p>يعالج مصروفاتي البيانات التي تدخلها، مثل أسماء المحافظ والمعاملات ومبالغها وتصنيفاتها وملاحظاتها والميزانيات والأهداف المالية، لعرض السجلات والملخصات ومزامنة البيانات التي تدعمها الخدمة. يحتفظ التطبيق أيضًا ببعض الإعدادات والبيانات على جهازك أو في متصفحك لدعم الاستخدام دون اتصال. عند استخدام أدوات اختيار صور الإيصالات أو الإدخال الصوتي، يطلب التطبيق أذونات الجهاز اللازمة للميزة، وقد تُعالج خدمة التعرف على الكلام في جهازك أو متصفحك الإدخال الصوتي.</p>
+          </section>
+          <section>
+            <h2 id="ar-sharing" tabindex="-1">المشاركة ومقدمو الخدمة</h2>
+            <p>تظهر سجلات المحفظة المشتركة والمعلومات المتعلقة بنشاط أعضائها للمشاركين فيها بحسب صلاحياتهم. عند تصدير تقرير أو نسخة احتياطية ومشاركتها، يستلم الملف من تختاره أنت. نستخدم Supabase للمصادقة وتخزين البيانات ومزامنتها، وGoogle عند اختيار تسجيل الدخول به، وGitHub Pages لاستضافة موقع الويب. قد تعالج خدمات الاستضافة معلومات الاتصال اللازمة لتقديم الخدمة وتشغيلها.</p>
+          </section>
+          <section>
+            <h2 id="ar-retention" tabindex="-1">الاحتفاظ بالبيانات وطلبات الحذف</h2>
+            <p>نحتفظ ببيانات الحساب والسجلات ما دامت مطلوبة لتشغيل حسابك وتقديم الخدمة. لطلب الوصول إلى بياناتك أو تصحيحها أو حذف حسابك والبيانات المرتبطة به، راسلنا من بريد حسابك. قد تستلزم معالجة الطلب التحقق من هويتك ومراجعة السجلات المشتركة أو البيانات التي يلزم الاحتفاظ بها بموجب القانون. يمكنك إدارة وصول مصروفاتي من إعدادات حساب Google، ومسح البيانات المحلية من إعدادات التطبيق أو المتصفح.</p>
+          </section>
+          <section>
+            <h2 id="ar-contact" tabindex="-1">التواصل</h2>
+            <p>لأي سؤال أو طلب يتعلق ببياناتك، راسلنا على <a href="mailto:dyahunter35@gmail.com" dir="ltr">dyahunter35@gmail.com</a>.</p>
+          </section>
+        </div>
+      </div>
     </article>
     <article data-locale="en" hidden>
-      <h1>Privacy Policy</h1>
-      <p><small>Last updated <time datetime="2026-12-03">December 3, 2026</time></small></p>
-      <p>This policy explains how Masroufati handles your data when you use our website or app to record expenses and manage budgets and wallets.</p>
-      <h2>Accounts and Sign in with Google</h2>
-      <p>We use your name and email address to create your profile and identify your account. If you choose Google sign-in, Google provides basic identity information such as your email address, Google account identifier, name, and profile picture when available. Supabase Auth verifies your identity, links it to your Masroufati account, and may store profile information with that account. We use Google data for authentication, account management, and showing the account holder’s identity within the service. We do not request access to Gmail or Google Drive, sell Google user data, or use it for advertising.</p>
-      <h2>Expense records and local storage</h2>
-      <p>Masroufati processes information you enter, including wallet names, transaction amounts and categories, notes, budgets, and savings goals. This powers records and summaries and synchronizes supported data. Some settings and data are stored on your device or in your browser for offline use. Selecting receipt images or using voice input requires the relevant device permissions. Your device or browser’s speech recognition service may process voice input.</p>
-      <h2>Sharing and service providers</h2>
-      <p>Shared wallet members can see records and activity in that wallet according to their permissions. When you export and share a report or backup, the recipient you select receives the file. We use Supabase for authentication, storage, and synchronization, Google when you choose Google sign-in, and GitHub Pages to host the website. Hosting providers may process connection information as needed to deliver and operate the service.</p>
-      <h2>Retention and deletion requests</h2>
-      <p>We keep account information and records as long as needed to operate your account and deliver the service. To request access, correction, or deletion of your account and associated data, contact us from the email address associated with your account. We may need to verify your identity and review shared records or information we are legally required to retain. You can manage Masroufati’s access in your Google Account settings and clear local data through your app or browser settings.</p>
-      <h2>Contact</h2>
-      <p>For questions or requests about your data, email <a href="mailto:dyahunter35@gmail.com">dyahunter35@gmail.com</a>.</p>
+      <header class="legal-title">
+        <h1>Privacy Policy</h1>
+        <p><small>Last updated <time datetime="2026-12-03">December 3, 2026</time></small></p>
+      </header>
+      <div class="legal-layout">
+        <nav class="legal-index" aria-labelledby="contents-en">
+          <h2 id="contents-en">On this page</h2>
+          <ul>
+            <li><a href="#en-accounts">Accounts and Sign in with Google</a></li>
+            <li><a href="#en-local-storage">Expense records and local storage</a></li>
+            <li><a href="#en-sharing">Sharing and service providers</a></li>
+            <li><a href="#en-retention">Retention and deletion requests</a></li>
+            <li><a href="#en-contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="legal-copy">
+          <p>This policy explains how Masroufati handles your data when you use our website or app to record expenses and manage budgets and wallets.</p>
+          <section>
+            <h2 id="en-accounts" tabindex="-1">Accounts and Sign in with Google</h2>
+            <p>We use your name and email address to create your profile and identify your account. If you choose Google sign-in, Google provides basic identity information such as your email address, Google account identifier, name, and profile picture when available. Supabase Auth verifies your identity, links it to your Masroufati account, and may store profile information with that account. We use Google data for authentication, account management, and showing the account holder’s identity within the service. We do not request access to Gmail or Google Drive, sell Google user data, or use it for advertising.</p>
+          </section>
+          <section>
+            <h2 id="en-local-storage" tabindex="-1">Expense records and local storage</h2>
+            <p>Masroufati processes information you enter, including wallet names, transaction amounts and categories, notes, budgets, and savings goals. This powers records and summaries and synchronizes supported data. Some settings and data are stored on your device or in your browser for offline use. Selecting receipt images or using voice input requires the relevant device permissions. Your device or browser’s speech recognition service may process voice input.</p>
+          </section>
+          <section>
+            <h2 id="en-sharing" tabindex="-1">Sharing and service providers</h2>
+            <p>Shared wallet members can see records and activity in that wallet according to their permissions. When you export and share a report or backup, the recipient you select receives the file. We use Supabase for authentication, storage, and synchronization, Google when you choose Google sign-in, and GitHub Pages to host the website. Hosting providers may process connection information as needed to deliver and operate the service.</p>
+          </section>
+          <section>
+            <h2 id="en-retention" tabindex="-1">Retention and deletion requests</h2>
+            <p>We keep account information and records as long as needed to operate your account and deliver the service. To request access, correction, or deletion of your account and associated data, contact us from the email address associated with your account. We may need to verify your identity and review shared records or information we are legally required to retain. You can manage Masroufati’s access in your Google Account settings and clear local data through your app or browser settings.</p>
+          </section>
+          <section>
+            <h2 id="en-contact" tabindex="-1">Contact</h2>
+            <p>For questions or requests about your data, email <a href="mailto:dyahunter35@gmail.com">dyahunter35@gmail.com</a>.</p>
+          </section>
+        </div>
+      </div>
     </article>
   </main>
-  <footer class="site-width site-footer">
+  <footer class="wrap foot">
     <small><span data-locale="ar">مصروفاتي</span><span data-locale="en" hidden>Masroufati</span></small>
     <a href="mailto:dyahunter35@gmail.com"><span data-locale="ar">تواصل معنا</span><span data-locale="en" hidden>Contact support</span></a>
   </footer>

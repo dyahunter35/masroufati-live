@@ -7,56 +7,112 @@
   <meta name="description" content="مصروفاتي تطبيق لمتابعة المصاريف والميزانيات وإدارة المحافظ الشخصية والمشتركة.">
   <title>مصروفاتي | إدارة المصاريف والميزانيات</title>
   <link rel="icon" href="favicon.png">
-  <link rel="stylesheet" href="legal.css">
+  <link rel="stylesheet" href="about.css">
   <script src="site-language.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="site-width header-inner">
-      <a class="brand" href="about.html">
-        <img src="icons/Icon-192.png" alt="" width="36" height="36">
-        <span data-locale="ar">مصروفاتي</span><span data-locale="en" hidden>Masroufati</span>
-      </a>
-      <nav class="site-nav">
-        <a href="about.html" aria-current="page"><span data-locale="ar">الرئيسية</span><span data-locale="en" hidden>Home</span></a>
-        <a href="terms.html"><span data-locale="ar">شروط الخدمة</span><span data-locale="en" hidden>Terms</span></a>
-        <a href="privacy.html"><span data-locale="ar">الخصوصية</span><span data-locale="en" hidden>Privacy</span></a>
-        <a href="https://github.com/dyahunter35/masroufati-live/releases/download/latest/masroufati-arm64-release.apk"><span data-locale="ar">تنزيل Android</span><span data-locale="en" hidden>Download for Android</span></a>
-        <button class="language" type="button" data-language-toggle hidden></button>
-      </nav>
-    </div>
+  <a class="skip-link" href="#main"><span data-locale="ar">انتقل إلى المحتوى</span><span data-locale="en" hidden>Skip to content</span></a>
+  <header class="wrap top">
+    <a class="brand" href="about.html" aria-current="page">
+      <img src="icons/Icon-192.png" alt="" width="44" height="44">
+      <span data-locale="ar">مصروفاتي</span><span data-locale="en" hidden>Masroufati</span>
+    </a>
+    <nav class="nav">
+      <a href="#features"><span data-locale="ar">المميزات</span><span data-locale="en" hidden>Features</span></a>
+      <a href="#preview"><span data-locale="ar">لقطات التطبيق</span><span data-locale="en" hidden>App screenshots</span></a>
+      <a href="#download"><span data-locale="ar">التنزيل</span><span data-locale="en" hidden>Download</span></a>
+    </nav>
+    <button class="language" type="button" data-language-toggle hidden></button>
   </header>
-  <main class="site-width">
+
+  <main class="wrap" id="main" tabindex="-1">
     <section class="hero">
       <div>
-        <h1><span data-locale="ar">تابع مصروفاتك في مكان واحد</span><span data-locale="en" hidden>Keep track of your spending</span></h1>
-        <p><span data-locale="ar">سجّل مصاريفك وإيراداتك، وتابع ميزانيتك. أنشئ محفظة شخصية أو شارك محفظة مع عائلتك أو مجموعتك.</span><span data-locale="en" hidden>Record expenses and income, stay on top of your budget, and manage a personal wallet or share one with family and friends.</span></p>
+        <h1 data-locale="ar">مصاريفك وميزانيتك في مكان واحد</h1><h1 data-locale="en" hidden>Your expenses and budgets in one place</h1>
+        <p data-locale="ar">سجّل مصاريفك وإيراداتك، تابع ميزانيتك، ونظّم محافظك الشخصية والمشتركة مع مصروفاتي.</p><p data-locale="en" hidden>Record expenses and income, track budgets, and manage personal and shared wallets with Masroufati.</p>
         <div class="actions">
-          <a class="button primary" href="https://github.com/dyahunter35/masroufati-live/releases/download/latest/masroufati-arm64-release.apk"><span data-locale="ar">تنزيل تطبيق Android</span><span data-locale="en" hidden>Download Android app</span></a>
-          <a class="button secondary" href="./"><span data-locale="ar">افتح تطبيق الويب</span><span data-locale="en" hidden>Open web app</span></a>
+          <a href="https://github.com/dyahunter35/masroufati-live/releases/download/latest/masroufati-arm64-release.apk" class="button primary"><span data-locale="ar">تنزيل Android ‏(ARM64)</span><span data-locale="en" hidden>Download Android (ARM64)</span></a>
+          <a href="https://dyahunter35.github.io/masroufati-live/" class="button secondary"><span data-locale="ar">افتح تطبيق الويب</span><span data-locale="en" hidden>Open web app</span></a>
         </div>
-        <p class="alternate-download"><a href="https://github.com/dyahunter35/masroufati-live/releases/download/latest/masroufati-universal-release.apk"><span data-locale="ar">تنزيل النسخة الشاملة</span><span data-locale="en" hidden>Download universal APK</span></a></p>
       </div>
-      <img src="assets/assets/images/onboarding_finance.png" alt="" width="850" height="850" fetchpriority="high">
+      <img class="phone" src="assets/screenshots/dashboard.png" lang="ar" alt="ملخص الأرصدة في شاشة مصروفاتي الرئيسية" width="780" height="1688">
     </section>
-    <div class="features">
-      <section>
-        <h2><span data-locale="ar">المصاريف والإيرادات</span><span data-locale="en" hidden>Expenses and income</span></h2>
-        <p><span data-locale="ar">سجّل معاملاتك وصنّفها وراجع حركة أموالك.</span><span data-locale="en" hidden>Record and categorize transactions to see where your money goes.</span></p>
-      </section>
-      <section>
-        <h2><span data-locale="ar">الميزانية</span><span data-locale="en" hidden>Budgeting</span></h2>
-        <p><span data-locale="ar">حدّد ميزانيتك الشهرية وتابع المبلغ المتبقي.</span><span data-locale="en" hidden>Set a monthly budget and see how much you have left.</span></p>
-      </section>
-      <section>
-        <h2><span data-locale="ar">المحافظ المشتركة</span><span data-locale="en" hidden>Shared wallets</span></h2>
-        <p><span data-locale="ar">ادعُ أعضاء المجموعة وحدّد صلاحياتهم.</span><span data-locale="en" hidden>Invite others to a wallet and manage what each member can access.</span></p>
-      </section>
-    </div>
+
+    <section class="section" id="features">
+      <div class="head">
+        <h2 data-locale="ar">أدوات لإدارة مصاريفك اليومية</h2><h2 data-locale="en" hidden>Tools for everyday spending</h2>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <span class="icon" aria-hidden="true">↗</span>
+          <h3 data-locale="ar">المصاريف والإيرادات</h3><h3 data-locale="en" hidden>Expenses and income</h3>
+          <p data-locale="ar">سجّل معاملاتك وصنّفها وراجع حركة أموالك.</p><p data-locale="en" hidden>Record and categorize transactions to see where your money goes.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true">◷</span>
+          <h3 data-locale="ar">الميزانية الشهرية</h3><h3 data-locale="en" hidden>Monthly budgets</h3>
+          <p data-locale="ar">حدّد ميزانية لكل فئة وتابع ما أنفقته والمبلغ المتبقي.</p><p data-locale="en" hidden>Set a budget for each category and see what you’ve spent and what’s left.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true">▤</span>
+          <h3 data-locale="ar">المحافظ المشتركة</h3><h3 data-locale="en" hidden>Shared wallets</h3>
+          <p data-locale="ar">شارك محفظة مع العائلة أو المجموعة ونظّم صلاحيات الأعضاء.</p><p data-locale="en" hidden>Share a wallet with family or a group and manage member access.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="showcase" id="preview">
+      <div class="head">
+        <h2 data-locale="ar">لقطات من تطبيق مصروفاتي</h2><h2 data-locale="en" hidden>Inside Masroufati</h2>
+        <p data-locale="ar">لقطات لنسخة الويب على مقاس الهاتف، ببيانات تجريبية.</p><p data-locale="en" hidden>Mobile screenshots of the web app with sample data.</p>
+      </div>
+      <div class="gallery">
+        <figure class="shot">
+          <a href="assets/screenshots/dashboard.png" aria-labelledby="caption-dashboard">
+            <img src="assets/screenshots/dashboard.png" lang="ar" alt="لقطة شاشة: الصفحة الرئيسية" width="780" height="1688" loading="lazy">
+          </a>
+          <figcaption id="caption-dashboard"><span data-locale="ar">الصفحة الرئيسية</span><span data-locale="en" hidden>Dashboard</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="assets/screenshots/transactions.png" aria-labelledby="caption-transactions">
+            <img src="assets/screenshots/transactions.png" lang="ar" alt="لقطة شاشة: سجل العمليات" width="780" height="1688" loading="lazy">
+          </a>
+          <figcaption id="caption-transactions"><span data-locale="ar">سجل العمليات</span><span data-locale="en" hidden>Transaction history</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="assets/screenshots/wallets.png" aria-labelledby="caption-wallets">
+            <img src="assets/screenshots/wallets.png" lang="ar" alt="لقطة شاشة: دفاتر المحافظ" width="780" height="1688" loading="lazy">
+          </a>
+          <figcaption id="caption-wallets"><span data-locale="ar">دفاتر المحافظ</span><span data-locale="en" hidden>Wallets</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section download" id="download">
+      <div>
+        <h2 data-locale="ar">نزّل مصروفاتي على Android</h2><h2 data-locale="en" hidden>Get Masroufati for Android</h2>
+        <p data-locale="ar">امسح الرمز بكاميرا هاتفك أو اضغط زر التنزيل للحصول على النسخة الشاملة.</p><p data-locale="en" hidden>Scan the code with your phone camera or use the download button to get the universal APK.</p>
+        <a href="https://github.com/dyahunter35/masroufati-live/releases/download/latest/masroufati-universal-release.apk" class="button primary"><span data-locale="ar">تنزيل النسخة الشاملة</span><span data-locale="en" hidden>Download universal APK</span></a>
+        <div class="actions download-links">
+          <a href="https://github.com/dyahunter35/masroufati-live/releases/download/latest/masroufati-arm64-release.apk"><span data-locale="ar">نسخة ARM64</span><span data-locale="en" hidden>ARM64 APK</span></a>
+          <a href="https://dyahunter35.github.io/masroufati-live/"><span data-locale="ar">افتح تطبيق الويب</span><span data-locale="en" hidden>Open web app</span></a>
+        </div>
+      </div>
+      <a class="qrpanel" href="https://github.com/dyahunter35/masroufati-live/releases/download/latest/masroufati-universal-release.apk">
+        <img src="assets/masroufati-qr.svg" width="196" height="196" alt="">
+        <span data-locale="ar">رمز QR لتنزيل النسخة الشاملة</span><span data-locale="en" hidden>Universal APK download QR code</span>
+      </a>
+    </section>
   </main>
-  <footer class="site-width site-footer">
-    <small><span data-locale="ar">مصروفاتي</span><span data-locale="en" hidden>Masroufati</span></small>
-    <a href="mailto:dyahunter35@gmail.com"><span data-locale="ar">تواصل معنا</span><span data-locale="en" hidden>Contact support</span></a>
+
+  <footer class="wrap foot">
+    <strong><span data-locale="ar">مصروفاتي</span><span data-locale="en" hidden>Masroufati</span></strong>
+    <nav class="nav">
+      <a href="https://dyahunter35.github.io/masroufati-live/"><span data-locale="ar">تطبيق الويب</span><span data-locale="en" hidden>Web app</span></a>
+      <a href="terms.html"><span data-locale="ar">شروط الخدمة</span><span data-locale="en" hidden>Terms of service</span></a>
+      <a href="privacy.html"><span data-locale="ar">الخصوصية</span><span data-locale="en" hidden>Privacy</span></a>
+      <a href="mailto:dyahunter35@gmail.com"><span data-locale="ar">تواصل معنا</span><span data-locale="en" hidden>Contact support</span></a>
+    </nav>
   </footer>
 </body>
 </html>
