@@ -18,8 +18,100 @@
 
   <title>مصروفاتي - إدارة المصاريف المالية</title>
   <link rel="manifest" href="manifest.json">
+  <style>
+    :root {
+      --loader-navy: #082237;
+      --loader-teal: #00ada8;
+      --loader-mint: #13d1c3;
+      --loader-gold: #f6b552;
+    }
+
+    html, body { margin: 0; min-height: 100%; background: #eaf4f7; }
+
+    #app-loader {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      color: var(--loader-navy);
+      background:
+        radial-gradient(circle at 50% 38%, rgba(19, 209, 195, .18), transparent 30%),
+        radial-gradient(circle at 15% 90%, rgba(0, 173, 168, .16), transparent 35%),
+        linear-gradient(145deg, #f5fbfc 0%, #e6f2f5 52%, #d8ebef 100%);
+      transition: opacity .45s ease, visibility .45s ease;
+    }
+
+    #app-loader.is-ready { opacity: 0; visibility: hidden; pointer-events: none; }
+
+    .loader-content { position: relative; z-index: 1; width: min(86vw, 360px); text-align: center; }
+    .loader-orbit {
+      position: relative;
+      width: 168px;
+      height: 168px;
+      margin: 0 auto 22px;
+      display: grid;
+      place-items: center;
+    }
+    .loader-orbit::before, .loader-orbit::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border: 2px solid rgba(0, 173, 168, .28);
+      border-radius: 50%;
+      animation: loader-spin 4.5s linear infinite;
+    }
+    .loader-orbit::after {
+      inset: 12px -8px;
+      border-color: rgba(246, 181, 82, .55) transparent rgba(246, 181, 82, .55) transparent;
+      animation-duration: 3.2s;
+      animation-direction: reverse;
+    }
+    .loader-orbit-ring {
+      position: absolute;
+      width: 124px;
+      height: 124px;
+      border-radius: 50%;
+      border: 7px solid rgba(0, 173, 168, .12);
+      border-top-color: var(--loader-teal);
+      border-right-color: var(--loader-mint);
+      animation: loader-spin 1.3s linear infinite;
+    }
+    .loader-logo {
+      width: 116px;
+      height: 116px;
+      object-fit: contain;
+      border-radius: 28px;
+      background: rgba(255, 255, 255, .86);
+      padding: 8px;
+      box-shadow: 0 18px 45px rgba(8, 34, 55, .16);
+      animation: loader-breathe 1.8s ease-in-out infinite;
+    }
+    .loader-title { margin: 0; font: 900 24px/1.2 Tahoma, Arial, sans-serif; letter-spacing: -.4px; }
+    .loader-subtitle { margin: 8px 0 20px; color: #526b78; font: 600 13px/1.5 Tahoma, Arial, sans-serif; }
+    .loader-progress { height: 7px; overflow: hidden; border-radius: 99px; background: rgba(8, 34, 55, .1); box-shadow: inset 0 1px 2px rgba(8, 34, 55, .08); }
+    .loader-progress > span { display: block; width: 12%; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--loader-teal), var(--loader-mint), var(--loader-gold)); animation: loader-progress 7s cubic-bezier(.2, .7, .3, 1) forwards; }
+    .loader-status { margin-top: 9px; color: #708590; font: 500 11px Tahoma, Arial, sans-serif; }
+    @keyframes loader-spin { to { transform: rotate(360deg); } }
+    @keyframes loader-breathe { 50% { transform: scale(1.035); } }
+    @keyframes loader-progress { 0% { width: 8%; } 75% { width: 78%; } 100% { width: 88%; } }
+    @media (prefers-reduced-motion: reduce) { .loader-orbit::before, .loader-orbit::after, .loader-orbit-ring, .loader-logo, .loader-progress > span { animation: none; } }
+  </style>
 </head>
 <body>
+  <div id="app-loader" role="status" aria-live="polite" aria-label="جاري تحميل مصروفاتي">
+    <div class="loader-content">
+      <div class="loader-orbit" aria-hidden="true">
+        <div class="loader-orbit-ring"></div>
+        <img class="loader-logo" src="icons/Icon-512.png" alt="مصروفاتي">
+      </div>
+      <h1 class="loader-title">مصروفاتي</h1>
+      <p class="loader-subtitle">نجهّز مساحتك المالية بأمان</p>
+      <div class="loader-progress" aria-hidden="true"><span></span></div>
+      <div class="loader-status">جاري التحميل...</div>
+    </div>
+  </div>
   <noscript>
     <h1>مصروفاتي</h1>
     <p>تطبيق لتسجيل المصاريف وإدارة الميزانيات والمحافظ الشخصية والمشتركة.</p>
@@ -29,6 +121,20 @@
       <a href="privacy.html">سياسة الخصوصية</a>
     </nav>
   </noscript>
+  <script>
+    (function () {
+      var loader = document.getElementById('app-loader');
+      var progress = loader && loader.querySelector('.loader-progress > span');
+      function finishLoading() {
+        if (!loader || loader.classList.contains('is-ready')) return;
+        if (progress) progress.style.width = '100%';
+        window.setTimeout(function () { loader.classList.add('is-ready'); }, 180);
+      }
+      window.addEventListener('flutter-first-frame', finishLoading, { once: true });
+      // Keep the app usable if a browser delays the first-frame event.
+      window.setTimeout(finishLoading, 15000);
+    })();
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
