@@ -12,11 +12,46 @@ firebase.initializeApp({
 });
 
 const messaging = firebase.messaging();
-messaging.onBackgroundMessage((payload) => {
+messaging.onBackgroundMessage(async (payload) => {
   const notification = payload.notification || {};
+  const data = payload.data || {};
+  if (data.type === 'app_update' || data.update_version) {
+    await storeUpdateNotice({
+      ...data,
+      version: data.version || data.update_version,
+      id: data.id || payload.messageId || `update-${data.version || data.update_version}`,
+      received_at: new Date().toISOString(),
+      title: data.title || notification.title || 'تحديث جديد لمصروفاتي',
+      body: data.body || notification.body || 'يتوفر تحديث جديد للتطبيق.',
+    });
+  }
   self.registration.showNotification(notification.title || 'مصروفاتي', {
     body: notification.body || 'لديك إشعار جديد',
     icon: '/icons/Icon-192.png',
-    data: payload.data || {},
+    data,
   });
+});
+
+function storeUpdateNotice(notice) {
+  return new Promise((resolve) => {
+    const request = indexedDB.open('masroufati-updates', 1);
+    request.onupgradeneeded = () => request.result.createObjectStore('notices', { keyPath: 'id' });
+    request.onsuccess = () => {
+      const db = request.result;
+      const tx = db.transaction('notices', 'readwrite');
+      tx.objectStore('notices').put(notice);
+      tx.oncomplete = () => { db.close(); resolve(); };
+      tx.onerror = () => { db.close(); resolve(); };
+    };
+    request.onerror = () => resolve();
+  });
+}
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const target = event.notification.data?.url || self.registration.scope;
+  event.waitUntil(clients.matchAll({ type: 'window', includeUncontrolled: true }).then((windows) => {
+    const existing = windows.find((client) => 'focus' in client);
+    return existing ? existing.focus() : clients.openWindow(target);
+  }));
 });
