@@ -1,0 +1,42 @@
+name: Publish Masroufati Android Release
+
+on:
+  push:
+    branches: [android-release]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Verify both APKs
+        run: sha256sum --check apk-checksums.txt
+
+      - name: Update the public release
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: latest
+          name: Masroufati for Android
+          draft: false
+          prerelease: false
+          make_latest: true
+          overwrite_files: true
+          fail_on_unmatched_files: true
+          body: |
+            Download the ARM64 APK for most current Android phones, or use the universal APK for wider compatibility.
+
+            [Open Masroufati on the web](https://dyahunter35.github.io/masroufati-live/about.html)
+          files: |
+            masroufati-arm64-release.apk
+            masroufati-universal-release.apk
+            apk-checksums.txt
