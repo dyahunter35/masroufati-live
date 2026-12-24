@@ -1,0 +1,2 @@
+b1ad9555305bb978a4bab839eb0e87feb5b21f8ff8da6a1570b1558f39a178e4  masroufati-arm64-release.apk
+e594a5ff2348ac760c1ffce4dac003887e702291273bbaec1645862709cd8eb5  masroufati-universal-release.apk
