@@ -1,7 +1,7 @@
 (function () {
   var release = window.MASROUFATI_RELEASE || {
     version: '1.0.0+1',
-    date: '2026-12-06'
+    date: '2026-12-24'
   };
   if (release.version.indexOf('__') === 0) release.version = '1.0.0+1';
   if (release.date.indexOf('__') === 0) release.date = '2026-12-04';

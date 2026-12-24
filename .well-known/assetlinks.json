@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.masroufati.app",
+      "sha256_cert_fingerprints": [
+        "F0:C9:1B:55:0D:DB:A2:55:1C:C6:D8:6E:42:8B:C1:E1:2E:41:CE:0D:48:DB:A2:09:F3:C5:8C:ED:8A:AB:72:18"
+      ]
+    }
+  }
+]
